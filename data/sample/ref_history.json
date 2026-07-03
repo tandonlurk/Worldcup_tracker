@@ -1,0 +1,22 @@
+{
+  "ref-castellanos": [
+    {"match_id": "GS-11", "date": "2026-06-13", "competition": "World Cup", "fouls": 26, "yellows": 4, "reds": 0, "penalties": 1, "var_reviews": 1, "var_overturns": 0},
+    {"match_id": "GS-29", "date": "2026-06-19", "competition": "World Cup", "fouls": 23, "yellows": 3, "reds": 0, "penalties": 0, "var_reviews": 1, "var_overturns": 0},
+    {"match_id": "GS-44", "date": "2026-06-24", "competition": "World Cup", "fouls": 25, "yellows": 4, "reds": 0, "penalties": 0, "var_reviews": 0, "var_overturns": 0},
+    {"match_id": "R32-03", "date": "2026-06-29", "competition": "World Cup", "fouls": 28, "yellows": 5, "reds": 1, "penalties": 1, "var_reviews": 2, "var_overturns": 1},
+    {"match_id": "CL-F23", "date": "2025-11-08", "competition": "Copa Libertadores", "fouls": 27, "yellows": 4, "reds": 0, "penalties": 0, "var_reviews": 1, "var_overturns": 0},
+    {"match_id": "CL-S19", "date": "2025-09-30", "competition": "Copa Libertadores", "fouls": 24, "yellows": 4, "reds": 0, "penalties": 1, "var_reviews": 1, "var_overturns": 0},
+    {"match_id": "WCQ-77", "date": "2025-06-10", "competition": "WC Qualifiers", "fouls": 22, "yellows": 3, "reds": 0, "penalties": 0, "var_reviews": 0, "var_overturns": 0},
+    {"match_id": "WCQ-61", "date": "2025-03-25", "competition": "WC Qualifiers", "fouls": 25, "yellows": 4, "reds": 0, "penalties": 0, "var_reviews": 1, "var_overturns": 0}
+  ],
+  "ref-okafor": [
+    {"match_id": "GS-08", "date": "2026-06-12", "competition": "World Cup", "fouls": 33, "yellows": 7, "reds": 0, "penalties": 1, "var_reviews": 2, "var_overturns": 1},
+    {"match_id": "GS-31", "date": "2026-06-20", "competition": "World Cup", "fouls": 30, "yellows": 6, "reds": 1, "penalties": 1, "var_reviews": 2, "var_overturns": 0},
+    {"match_id": "GS-52", "date": "2026-06-25", "competition": "World Cup", "fouls": 35, "yellows": 5, "reds": 0, "penalties": 2, "var_reviews": 3, "var_overturns": 1},
+    {"match_id": "R32-11", "date": "2026-06-30", "competition": "World Cup", "fouls": 31, "yellows": 8, "reds": 1, "penalties": 1, "var_reviews": 2, "var_overturns": 1},
+    {"match_id": "AFCON-F", "date": "2026-01-18", "competition": "AFCON", "fouls": 29, "yellows": 6, "reds": 0, "penalties": 0, "var_reviews": 1, "var_overturns": 0},
+    {"match_id": "AFCON-S2", "date": "2026-01-10", "competition": "AFCON", "fouls": 34, "yellows": 4, "reds": 1, "penalties": 1, "var_reviews": 2, "var_overturns": 1},
+    {"match_id": "WCQ-A19", "date": "2025-10-14", "competition": "WC Qualifiers", "fouls": 28, "yellows": 7, "reds": 0, "penalties": 1, "var_reviews": 1, "var_overturns": 0},
+    {"match_id": "WCQ-A08", "date": "2025-06-06", "competition": "WC Qualifiers", "fouls": 32, "yellows": 3, "reds": 0, "penalties": 0, "var_reviews": 1, "var_overturns": 0}
+  ]
+}

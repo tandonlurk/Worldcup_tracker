@@ -1,0 +1,23 @@
+{
+  "_note": "SYNTHETIC demo data. Officials, players and all statistics are fictional. Never post outside dry-run mode.",
+  "fixtures": [
+    {
+      "match_id": "R16-07",
+      "kickoff_utc": "2026-07-04T20:00:00+00:00",
+      "stage": "Round of 16",
+      "home": "Brazil",
+      "away": "Mexico",
+      "venue": "Estadio Azteca, Mexico City",
+      "knockout": true
+    },
+    {
+      "match_id": "R16-08",
+      "kickoff_utc": "2026-07-05T00:00:00+00:00",
+      "stage": "Round of 16",
+      "home": "France",
+      "away": "Senegal",
+      "venue": "MetLife Stadium, New Jersey",
+      "knockout": true
+    }
+  ]
+}

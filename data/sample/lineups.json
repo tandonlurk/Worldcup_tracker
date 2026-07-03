@@ -1,0 +1,43 @@
+{
+  "_note": "Only R16-07 has lineups, simulating the T-60min window. Player names and stats are fictional.",
+  "R16-07": {
+    "home": {
+      "team": "Brazil",
+      "formation": "4-2-3-1",
+      "line_height": 0.55,
+      "pressing_intensity": 0.6,
+      "players": [
+        {"name": "E. Luz", "position": "GK", "fouls_per90": 0.1, "fouled_per90": 0.2, "offsides_per90": 0.0, "cards_per90": 0.02},
+        {"name": "R. Cardoso", "position": "DF", "fouls_per90": 1.1, "fouled_per90": 0.6, "offsides_per90": 0.0, "cards_per90": 0.18},
+        {"name": "V. Nascimento", "position": "DF", "fouls_per90": 0.8, "fouled_per90": 0.3, "offsides_per90": 0.0, "cards_per90": 0.12},
+        {"name": "T. Barreto", "position": "DF", "fouls_per90": 0.9, "fouled_per90": 0.4, "offsides_per90": 0.0, "cards_per90": 0.15},
+        {"name": "G. Peixoto", "position": "DF", "fouls_per90": 1.3, "fouled_per90": 0.9, "offsides_per90": 0.1, "cards_per90": 0.22},
+        {"name": "C. Ferraz", "position": "MF", "fouls_per90": 1.8, "fouled_per90": 1.1, "offsides_per90": 0.0, "cards_per90": 0.28},
+        {"name": "D. Moura", "position": "MF", "fouls_per90": 1.4, "fouled_per90": 1.5, "offsides_per90": 0.1, "cards_per90": 0.16},
+        {"name": "P. Sales", "position": "MF", "fouls_per90": 0.9, "fouled_per90": 2.1, "offsides_per90": 0.3, "cards_per90": 0.10},
+        {"name": "I. Rocha", "position": "FW", "fouls_per90": 0.7, "fouled_per90": 2.4, "offsides_per90": 0.8, "cards_per90": 0.08},
+        {"name": "M. Tavares", "position": "FW", "fouls_per90": 0.6, "fouled_per90": 1.8, "offsides_per90": 0.9, "cards_per90": 0.06},
+        {"name": "L. Quaresma", "position": "FW", "fouls_per90": 0.8, "fouled_per90": 2.0, "offsides_per90": 0.6, "cards_per90": 0.09}
+      ]
+    },
+    "away": {
+      "team": "Mexico",
+      "formation": "4-3-3",
+      "line_height": 0.75,
+      "pressing_intensity": 0.8,
+      "players": [
+        {"name": "O. Fuentes", "position": "GK", "fouls_per90": 0.1, "fouled_per90": 0.3, "offsides_per90": 0.0, "cards_per90": 0.03},
+        {"name": "H. Salazar", "position": "DF", "fouls_per90": 1.5, "fouled_per90": 0.5, "offsides_per90": 0.1, "cards_per90": 0.25},
+        {"name": "J. Baeza", "position": "DF", "fouls_per90": 1.0, "fouled_per90": 0.4, "offsides_per90": 0.0, "cards_per90": 0.14},
+        {"name": "A. Cervantes", "position": "DF", "fouls_per90": 1.2, "fouled_per90": 0.3, "offsides_per90": 0.0, "cards_per90": 0.20},
+        {"name": "R. Zepeda", "position": "DF", "fouls_per90": 1.4, "fouled_per90": 0.8, "offsides_per90": 0.1, "cards_per90": 0.24},
+        {"name": "F. Alanis", "position": "MF", "fouls_per90": 2.1, "fouled_per90": 1.3, "offsides_per90": 0.0, "cards_per90": 0.35},
+        {"name": "E. Coronado", "position": "MF", "fouls_per90": 1.6, "fouled_per90": 1.6, "offsides_per90": 0.1, "cards_per90": 0.22},
+        {"name": "S. Palacios", "position": "MF", "fouls_per90": 1.2, "fouled_per90": 1.9, "offsides_per90": 0.2, "cards_per90": 0.15},
+        {"name": "K. Montaño", "position": "FW", "fouls_per90": 0.9, "fouled_per90": 2.2, "offsides_per90": 0.7, "cards_per90": 0.11},
+        {"name": "U. Renteria", "position": "FW", "fouls_per90": 0.7, "fouled_per90": 1.7, "offsides_per90": 1.1, "cards_per90": 0.07},
+        {"name": "B. Iturbe", "position": "FW", "fouls_per90": 0.8, "fouled_per90": 2.3, "offsides_per90": 0.5, "cards_per90": 0.10}
+      ]
+    }
+  }
+}

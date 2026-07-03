@@ -1,0 +1,14 @@
+{
+  "R16-07": [
+    {"official_id": "ref-castellanos", "name": "M. Castellanos", "country": "Uruguay", "role": "REFEREE"},
+    {"official_id": "ar-bravo", "name": "J. Bravo", "country": "Uruguay", "role": "ASSISTANT_1"},
+    {"official_id": "ar-ortiz", "name": "L. Ortiz", "country": "Uruguay", "role": "ASSISTANT_2"},
+    {"official_id": "var-krause", "name": "P. Krause", "country": "Germany", "role": "VAR"}
+  ],
+  "R16-08": [
+    {"official_id": "ref-okafor", "name": "A. Okafor", "country": "Nigeria", "role": "REFEREE"},
+    {"official_id": "ar-mensah", "name": "T. Mensah", "country": "Ghana", "role": "ASSISTANT_1"},
+    {"official_id": "ar-ndiaye", "name": "S. Ndiaye", "country": "Senegal", "role": "ASSISTANT_2"},
+    {"official_id": "var-vermeulen", "name": "R. Vermeulen", "country": "Netherlands", "role": "VAR"}
+  ]
+}
